@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Tin Tức Bóng Đá</title>
+    <style>
+        /* Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f2f2f2;
+            color: #222;
+        }
+
+        /* Header */
+        header {
+            background: #00cc14;
+            color: white;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            font-size: 26px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 15px;
+            font-weight: bold;
+        }
+
+        nav .btn-login {
+            background: white;
+            color: #00cc14;
+            padding: 6px 12px;
+            border-radius: 5px;
+        }
+
+        /* Tin tức */
+        main {
+            padding: 20px;
+        }
+
+        main h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #00cc14;
+        }
+
+        .news-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .news-item {
+            background: white;
+            border-radius: 10px;
+            padding: 15px;
+            text-align: center;
+            box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .news-item img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .news-item h3 {
+            margin: 10px 0;
+            font-size: 18px;
+            color: #333;
+        }
+
+        .news-item p {
+            font-size: 14px;
+            color: #555;
+            margin-bottom: 10px;
+        }
+
+        .btn-view {
+            display: inline-block;
+            padding: 8px 15px;
+            background: #0066cc;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        .btn-view:hover {
+            background: #004c99;
+        }
+
+        /* Footer */
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Header -->
+    <header>
+        <h1>Tin Tức Bóng Đá 24h</h1>
+        <nav>
+            <a href="./index.html">Trang chủ</a>
+            <a href="./bongda.html">Bóng đá</a>
+            <a href="./bongchuyen.html">Bóng chuyền</a>
+            <a href="./bongro.html">Bóng rổ</a>
+            <a href="./register.html">Đăng ký</a>
+            <a href="./login.html" class="btn-login"><i class="fa-solid fa-circle-user"></i>Đăng nhập</a>
+        </nav>
+    </header>
+
+    <!-- Trang chủ -->
+    <main id="homePage">
+        <h2>Tin nóng bóng đá hôm nay</h2>
+        <div class="news-container">
+            <div class="news-item">
+                <img src="bd1.jpg" alt="Tin bóng đá 1">
+                <h3>Messi lập hat-trick</h3>
+                <p>Messi tỏa sáng rực rỡ trong trận đấu đêm qua, ghi 3 bàn giúp đội nhà thắng lớn.</p>
+                <a href="#" class="btn-view">Xem ngay</a>
+            </div>
+            <div class="news-item">
+                <img src="bd2.jpg" alt="Tin bóng đá 2">
+                <h3>MU thắng kịch tính</h3>
+                <p>Manchester United thắng Liverpool 2-1 trong trận cầu đinh.</p>
+                <a href="#" class="btn-view">Xem ngay</a>
+            </div>
+            <div class="news-item">
+                <img src="bd3.jpg" alt="Tin bóng đá 3">
+                <h3>Ronaldo ghi bàn đẹp mắt</h3>
+                <p>Ronaldo lập siêu phẩm từ ngoài vòng cấm, khiến khán giả nổ tung.</p>
+                <a href="#" class="btn-view">Xem ngay</a>
+            </div>
+            <div class="news-item">
+                <img src="bd4.jpg" alt="Tin bóng đá 4">
+                <h3>Real Madrid vô địch</h3>
+                <p>Real Madrid đăng quang La Liga sớm 3 vòng đấu.</p>
+                <a href="#" class="btn-view">Xem ngay</a>
+            </div>
+            <div class="news-item">
+                <img src="bd5.jpg" alt="Tin bóng đá 5">
+                <h3>PSG thắng 5-0</h3>
+                <p>PSG hủy diệt đối thủ tại Ligue 1 với tỷ số đậm.</p>
+                <a href="#" class="btn-view">Xem ngay</a>
+            </div>
+            <div class="news-item">
+                <img src="bd6.jpg" alt="Tin bóng đá 6">
+                <h3>Arsenal chiêu mộ sao Serie A</h3>
+                <p>Arsenal công bố tân binh bom tấn hè này.</p>
+                <a href="#" class="btn-view">Xem ngay</a>
+            </div>
+            <div class="news-item">
+                <img src="bd7.jpg" alt="Tin bóng đá 7">
+                <h3>Barca thắng 4-1</h3>
+                <p>Barcelona thắng tưng bừng trên sân nhà Camp Nou.</p>
+                <a href="#" class="btn-view">Xem ngay</a>
+            </div>
+            <div class="news-item">
+                <img src="bd8.jpg" alt="Tin bóng đá 8">
+                <h3>Mbappe lập cú đúp</h3>
+                <p>Mbappe tiếp tục giúp PSG giữ ngôi đầu bảng.</p>
+                <a href="#" class="btn-view">Xem ngay</a>
+            </div>
+            <div class="news-item">
+                <img src="bd9.jpg" alt="Tin bóng đá 9">
+                <h3>Chelsea thắng 3-0</h3>
+                <p>Chelsea mở màn mùa giải bằng chiến thắng ấn tượng.</p>
+                <a href="#" class="btn-view">Xem ngay</a>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-dark text-white text-center py-3 mt-4">
+        <p class="mb-0">© 2025 24h Thể Thao | Liên hệ: info@24h.vn</p>
+    </footer>
+</body>
+
+</html>

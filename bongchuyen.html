@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Tin Tức Bóng Chuyền</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f2f2f2;
+      color: #222;
+    }
+
+    header {
+      background: #cc6600;
+      color: white;
+      padding: 15px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      font-size: 26px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 15px;
+      font-weight: bold;
+    }
+
+    nav .btn-login {
+      background: white;
+      color: #cc6600;
+      padding: 6px 12px;
+      border-radius: 5px;
+    }
+
+    main {
+      padding: 20px;
+    }
+
+    main h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #cc6600;
+    }
+
+    .news-container {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .news-item {
+      background: white;
+      border-radius: 10px;
+      padding: 15px;
+      text-align: center;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    .news-item img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+
+    .news-item h3 {
+      margin: 10px 0;
+      font-size: 18px;
+      color: #333;
+    }
+
+    .news-item p {
+      font-size: 14px;
+      color: #555;
+      margin-bottom: 10px;
+    }
+
+    .btn-view {
+      display: inline-block;
+      padding: 8px 15px;
+      background: #cc6600;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      transition: 0.3s;
+    }
+
+    .btn-view:hover {
+      background: #994d00;
+    }
+
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Tin Tức Bóng Chuyền 🏐</h1>
+    <nav>
+      <a href="./index.html">Trang chủ</a>
+      <a href="./bongda.html">Bóng đá</a>
+      <a href="./bongchuyen.html">Bóng chuyền</a>
+      <a href="./bongro.html">Bóng rổ</a>
+      <a href="./register.html">Đăng ký</a>
+      <a href="./login.html" class="btn-login"><i class="fa-solid fa-circle-user"></i>Đăng nhập</a>
+    </nav>
+  </header>
+
+  <!-- Trang chủ -->
+  <main id="homePage">
+    <h2>Tin nóng bóng chuyền hôm nay</h2>
+    <div class="news-container">
+      <div class="news-item"><img src="vc1.jpg">
+        <h3>Việt Nam thắng Thái Lan</h3>
+        <p>Tuyển bóng chuyền nữ Việt Nam đánh bại Thái Lan với tỷ số 3-2 đầy kịch tính.</p><a href="#"
+          class="btn-view">Xem ngay</a>
+      </div>
+      <div class="news-item"><img src="vc2.jpg">
+        <h3>Chung kết Cúp châu Á</h3>
+        <p>Giải vô địch bóng chuyền châu Á bước vào vòng chung kết đầy hấp dẫn.</p><a href="#" class="btn-view">Xem
+          ngay</a>
+      </div>
+      <div class="news-item"><img src="vc3.jpg">
+        <h3>Chủ công xuất sắc</h3>
+        <p>Một VĐV trẻ gây ấn tượng mạnh với những cú đập uy lực.</p><a href="#" class="btn-view">Xem ngay</a>
+      </div>
+      <div class="news-item"><img src="vc4.jpg">
+        <h3>SEA Games 32</h3>
+        <p>Tuyển bóng chuyền Việt Nam chuẩn bị cho kỳ SEA Games sắp tới.</p><a href="#" class="btn-view">Xem ngay</a>
+      </div>
+      <div class="news-item"><img src="vc5.jpg">
+        <h3>CLB Hà Nội vô địch</h3>
+        <p>Đội bóng chuyền Hà Nội giành ngôi vô địch quốc gia.</p><a href="#" class="btn-view">Xem ngay</a>
+      </div>
+      <div class="news-item"><img src="vc6.jpg">
+        <h3>HLV trưởng phát biểu</h3>
+        <p>HLV tuyển nữ chia sẻ chiến lược trước vòng loại.</p><a href="#" class="btn-view">Xem ngay</a>
+      </div>
+      <div class="news-item"><img src="vc7.jpg">
+        <h3>Chủ công Thái Lan</h3>
+        <p>Ngôi sao bóng chuyền Thái Lan gây bão với phong độ ấn tượng.</p><a href="#" class="btn-view">Xem ngay</a>
+      </div>
+      <div class="news-item"><img src="vc8.jpg">
+        <h3>Giải vô địch thế giới</h3>
+        <p>Hàng triệu người hâm mộ theo dõi giải bóng chuyền thế giới.</p><a href="#" class="btn-view">Xem ngay</a>
+      </div>
+      <div class="news-item"><img src="vc9.jpg">
+        <h3>Trận cầu 5 set</h3>
+        <p>Hai đội bóng tạo nên trận cầu nghẹt thở kéo dài hơn 2 giờ.</p><a href="#" class="btn-view">Xem ngay</a>
+      </div>
+    </div>
+  </main>
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center py-3 mt-4">
+    <p class="mb-0">© 2025 24h Thể Thao | Liên hệ: info@24h.vn</p>
+  </footer>
+</body>
+
+</html>

@@ -1,0 +1,49 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+    height: 100vh;
+}
+#login-container
+{justify-content: center;
+    background-color: white;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%)
+}
+h2{
+    font-size: 20px;
+    font-weight: bold;
+display: inline-block;
+position: relative;s
+justify-content: center;
+align-items: center;
+
+}
+form{
+   border: 1px solid #dadce0;
+      border-radius: 5px;
+     padding: 30px;
+     margin-bottom: 12px;
+        }
+input {
+    display: block;
+    width: 300px;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    height: 50px;
+}
+button{
+    width: 100%;
+    padding: 10px;
+        background: rgb(23, 117, 33);
+        border: none;
+        border-radius: 5px;
+      font-weight: bold;
+        cursor: pointer;
+        box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.2);
+}

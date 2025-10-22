@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tin Tức Bóng Rổ</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f9f9f9;
+            color: #222;
+        }
+
+        header {
+            background: #ff6600;
+            color: white;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            font-size: 26px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 15px;
+            font-weight: bold;
+        }
+
+        nav .btn-login {
+            background: white;
+            color: #ff6600;
+            padding: 6px 12px;
+            border-radius: 5px;
+        }
+
+        main {
+            padding: 20px;
+        }
+
+        main h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #ff6600;
+        }
+
+        .news-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .news-item {
+            background: white;
+            border-radius: 10px;
+            padding: 15px;
+            text-align: center;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .news-item img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .news-item h3 {
+            margin: 10px 0;
+            font-size: 18px;
+            color: #333;
+        }
+
+        .news-item p {
+            font-size: 14px;
+            color: #555;
+            margin-bottom: 10px;
+        }
+
+        .btn-view {
+            display: inline-block;
+            padding: 8px 15px;
+            background: #ff6600;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        .btn-view:hover {
+            background: #cc5200;
+        }
+
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Tin Tức Bóng Rổ 🏀</h1>
+        <nav>
+            <a href="./index.html">Trang chủ</a>
+            <a href="./bongda.html">Bóng đá</a>
+            <a href="./bongchuyen.html">Bóng chuyền</a>
+            <a href="./bongro.html">Bóng rổ</a>
+            <a href="./register.html">Đăng ký</a>
+            <a href="./login.html" class="btn-login"><i class="fa-solid fa-circle-user"></i>Đăng nhập</a>
+        </nav>
+    </header>
+
+    <!-- Trang chủ -->
+    <main id="homePage">
+        <h2>Tin nóng bóng rổ hôm nay</h2>
+        <div class="news-container">
+            <div class="news-item"><img src="br1.jpg">
+                <h3>LeBron James tỏa sáng</h3>
+                <p>LeBron James ghi 35 điểm giúp Lakers thắng ngoạn mục.</p><a href="#" class="btn-view">Xem ngay</a>
+            </div>
+            <div class="news-item"><img src="br2.jpg">
+                <h3>Steph Curry lập kỷ lục</h3>
+                <p>Curry vượt qua kỷ lục ném 3 điểm mọi thời đại.</p><a href="#" class="btn-view">Xem ngay</a>
+            </div>
+            <div class="news-item"><img src="br3.jpg">
+                <h3>NBA Playoffs căng thẳng</h3>
+                <p>Các đội bóng cạnh tranh quyết liệt cho chức vô địch NBA.</p><a href="#" class="btn-view">Xem ngay</a>
+            </div>
+            <div class="news-item"><img src="br4.jpg">
+                <h3>Giannis bùng nổ</h3>
+                <p>Giannis ghi triple-double trong trận đấu quan trọng.</p><a href="#" class="btn-view">Xem ngay</a>
+            </div>
+            <div class="news-item"><img src="br5.jpg">
+                <h3>Durant trở lại</h3>
+                <p>Kevin Durant tái xuất sau chấn thương và ghi 28 điểm.</p><a href="#" class="btn-view">Xem ngay</a>
+            </div>
+            <div class="news-item"><img src="br6.jpg">
+                <h3>Boston Celtics thăng hoa</h3>
+                <p>Celtics tiếp tục chuỗi 8 trận thắng liên tiếp.</p><a href="#" class="btn-view">Xem ngay</a>
+            </div>
+            <div class="news-item"><img src="br7.jpg">
+                <h3>All-Star Game hấp dẫn</h3>
+                <p>Trận All-Star năm nay gây ấn tượng mạnh với người hâm mộ.</p><a href="#" class="btn-view">Xem
+                    ngay</a>
+            </div>
+            <div class="news-item"><img src="br8.jpg">
+                <h3>Luka Doncic bùng nổ</h3>
+                <p>Doncic ghi 40 điểm trong trận đấu then chốt.</p><a href="#" class="btn-view">Xem ngay</a>
+            </div>
+            <div class="news-item"><img src="br9.jpg">
+                <h3>Chicago Bulls thắng đậm</h3>
+                <p>Bulls đánh bại đối thủ với cách biệt 25 điểm.</p><a href="#" class="btn-view">Xem ngay</a>
+            </div>
+        </div>
+    </main>
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center py-3 mt-4">
+        <p class="mb-0">© 2025 24h Thể Thao | Liên hệ: info@24h.vn</p>
+    </footer>
+</body>
+
+</html>
